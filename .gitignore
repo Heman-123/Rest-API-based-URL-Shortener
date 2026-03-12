@@ -1,0 +1,29 @@
+# Maven
+target/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# VS Code
+.vscode/
+
+# Eclipse/STS
+.classpath
+.project
+.settings/
+
+# Maven wrapper (keep if you add it later)
+.mvn/
+
+
